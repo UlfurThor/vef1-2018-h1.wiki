@@ -1,3 +1,7 @@
 Rule 1 - comment in english.
 
-step 1: install [node.js](https://nodejs.org/en/)
+step 1: install [node.js](https://nodejs.org/en/) v10
+
+step 2: download the repo
+
+step 3: open/go to the repo in node.js command promp. Run npm install

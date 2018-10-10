@@ -1,1 +1,3 @@
-Welcome to the vef1-2018-h1 wiki!
+Rule 1 - comment in english.
+
+step 1: install [node.js](https://nodejs.org/en/)

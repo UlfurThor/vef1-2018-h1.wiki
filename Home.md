@@ -1,4 +1,4 @@
-Rule 1 - comment in english.
+Rule 1 - comment/code in english.
 
 step 1: install [node.js](https://nodejs.org/en/) v10
 
